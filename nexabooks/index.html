@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home – NeXabooks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Roboto:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    :root {
+      --primary: #0e3d4b;
+      --secondary: #ff9900;
+      --accent: #000000;
+      --text: #7a7a7a;
+      --white: #ffffff;
+      --light-bg: #edeaea;
+      --lighter-bg: #f7f7f7;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      font-size: 16px;
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a { text-decoration: none; color: inherit; }
+    h1,h2,h3,h4,h5,h6 { font-family: 'Barlow', sans-serif; }
+
+    .container { max-width: 1170px; margin: 0 auto; padding: 0 20px; }
+
+    /* ───────────── TOP BAR ───────────── */
+    .topbar {
+      background: var(--lighter-bg);
+      padding: 8px 0;
+      font-size: 14px;
+    }
+    .topbar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .topbar-left { display: flex; gap: 30px; flex-wrap: wrap; }
+    .topbar-item { display: flex; align-items: center; gap: 10px; color: var(--text); }
+    .topbar-item i { color: var(--secondary); font-size: 16px; }
+    .topbar-right { display: flex; gap: 8px; }
+    .social-icon {
+      width: 36px; height: 36px;
+      background: var(--primary);
+      color: var(--white);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 14px;
+      transition: background 0.3s;
+    }
+    .social-icon:hover { background: var(--secondary); }
+
+    /* ───────────── NAVBAR ───────────── */
+    nav {
+      background: var(--primary);
+      padding: 14px 0;
+      position: sticky; top: 0; z-index: 999;
+    }
+    nav .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .nav-logo {
+      font-family: 'Barlow', sans-serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--white);
+      letter-spacing: 1px;
+    }
+    .nav-logo span { color: var(--secondary); }
+    .nav-links { display: flex; gap: 6px; align-items: center; }
+    .nav-links a {
+      color: var(--white);
+      font-weight: 700;
+      font-size: 15px;
+      padding: 8px 14px;
+      text-transform: capitalize;
+      transition: color 0.3s;
+    }
+    .nav-links a:hover, .nav-links a.active { color: var(--secondary); }
+    .nav-btn {
+      background: var(--secondary);
+      color: var(--white) !important;
+      border-radius: 50px;
+      padding: 10px 24px !important;
+      font-weight: 600 !important;
+      display: flex; align-items: center; gap: 8px;
+      transition: background 0.3s, color 0.3s !important;
+    }
+    .nav-btn:hover { background: var(--white); color: var(--primary) !important; }
+    .hamburger { display: none; font-size: 28px; color: var(--secondary); cursor: pointer; }
+
+    /* ───────────── HERO ───────────── */
+    .hero {
+      background: var(--light-bg);
+      padding: 80px 0 0;
+      overflow: hidden;
+    }
+    .hero .container {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+    }
+    .hero-content { flex: 0 0 58%; }
+    .hero-label {
+      color: var(--secondary);
+      font-family: 'Roboto', sans-serif;
+      font-size: 18px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+    .hero-title {
+      font-size: 62px;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.15;
+      margin-bottom: 20px;
+      text-transform: capitalize;
+    }
+    .hero-title span { color: var(--primary); }
+    .hero-desc {
+      font-size: 17px;
+      color: var(--text);
+      margin-bottom: 34px;
+      max-width: 520px;
+    }
+    .hero-actions { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+    .btn-primary {
+      background: var(--primary);
+      color: var(--white);
+      padding: 14px 30px;
+      border-radius: 4px;
+      font-weight: 600;
+      font-size: 15px;
+      transition: background 0.3s;
+    }
+    .btn-primary:hover { background: #0a2d38; }
+    .btn-secondary {
+      background: var(--secondary);
+      color: var(--white);
+      padding: 14px 30px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 15px;
+      display: flex; align-items: center; gap: 8px;
+      transition: background 0.3s;
+    }
+    .btn-secondary:hover { background: #e08800; }
+    .hero-image { flex: 1; display: flex; justify-content: flex-end; align-items: flex-end; }
+    .hero-image-placeholder {
+      width: 100%;
+      max-width: 460px;
+      height: 400px;
+      background: linear-gradient(135deg, var(--primary) 0%, #1a6580 100%);
+      border-radius: 8px 8px 0 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      text-align: center;
+      padding: 30px;
+    }
+    .hero-image-placeholder i { font-size: 64px; opacity: 0.4; margin-bottom: 16px; }
+    .hero-image-placeholder p { font-size: 14px; opacity: 0.6; }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--white);
+      border-left: 4px solid var(--secondary);
+      padding: 10px 20px;
+      border-radius: 0 4px 4px 0;
+      margin-top: 30px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    }
+    .hero-badge i { color: var(--secondary); font-size: 20px; }
+    .hero-badge-text strong { display: block; color: var(--accent); font-size: 15px; }
+    .hero-badge-text span { color: var(--text); font-size: 13px; }
+
+    /* ───────────── ABOUT ───────────── */
+    .about { padding: 90px 0; background: var(--white); }
+    .about .container { display: flex; gap: 60px; align-items: center; }
+    .about-image { flex: 0 0 45%; }
+    .about-img-box {
+      background: linear-gradient(135deg, var(--primary) 0%, #1a6580 100%);
+      height: 420px;
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      color: var(--white);
+      font-size: 80px;
+      opacity: 0.8;
+      position: relative;
+    }
+    .about-img-box::after {
+      content: '';
+      position: absolute;
+      bottom: -12px; right: -12px;
+      width: 100%; height: 100%;
+      border: 3px solid var(--secondary);
+      border-radius: 8px;
+      z-index: -1;
+    }
+    .about-content { flex: 1; }
+    .section-label {
+      color: var(--secondary);
+      font-size: 16px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+    .section-title {
+      font-size: 42px;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.2;
+      margin-bottom: 20px;
+      text-transform: capitalize;
+    }
+    .about-desc { color: var(--text); font-size: 16px; margin-bottom: 24px; line-height: 1.8; }
+    .about-features { list-style: none; margin-bottom: 30px; }
+    .about-features li {
+      display: flex; align-items: center; gap: 12px;
+      padding: 8px 0;
+      color: var(--accent);
+      font-size: 15px;
+      font-weight: 500;
+    }
+    .about-features li i { color: var(--secondary); }
+
+    /* ───────────── SERVICES ───────────── */
+    .services { padding: 90px 0; background: var(--light-bg); }
+    .section-header { text-align: center; margin-bottom: 60px; }
+    .section-desc { max-width: 620px; margin: 0 auto; font-size: 16px; color: var(--text); }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+    .service-card {
+      background: var(--white);
+      border-radius: 8px;
+      padding: 36px 28px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+      transition: transform 0.3s, box-shadow 0.3s;
+      border-bottom: 3px solid transparent;
+    }
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+      border-bottom-color: var(--secondary);
+    }
+    .service-icon {
+      width: 60px; height: 60px;
+      background: var(--primary);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 20px;
+      transition: background 0.3s;
+    }
+    .service-card:hover .service-icon { background: var(--secondary); }
+    .service-icon i { color: var(--white); font-size: 24px; }
+    .service-card h3 {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 12px;
+      text-transform: capitalize;
+    }
+    .service-card p { font-size: 15px; color: var(--text); line-height: 1.7; margin-bottom: 18px; }
+    .read-more {
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 14px;
+      display: flex; align-items: center; gap: 6px;
+      transition: color 0.3s;
+    }
+    .read-more:hover { color: var(--secondary); }
+
+    /* ───────────── STATS ───────────── */
+    .stats { background: var(--primary); padding: 60px 0; }
+    .stats .container {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      text-align: center;
+    }
+    .stat-item { padding: 20px; }
+    .stat-number {
+      font-family: 'Barlow', sans-serif;
+      font-size: 52px;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1;
+    }
+    .stat-number span { color: var(--secondary); }
+    .stat-label { color: rgba(255,255,255,0.7); font-size: 15px; margin-top: 6px; text-transform: capitalize; }
+
+    /* ───────────── FAQ ───────────── */
+    .faq { padding: 90px 0; background: var(--white); }
+    .faq .container { display: flex; gap: 60px; align-items: flex-start; }
+    .faq-left { flex: 0 0 40%; }
+    .faq-left .section-title { text-align: left; }
+    .faq-left p { color: var(--text); margin-bottom: 28px; }
+    .faq-right { flex: 1; }
+    .faq-item {
+      border: 1px solid #e8e8e8;
+      border-radius: 6px;
+      margin-bottom: 14px;
+      overflow: hidden;
+    }
+    .faq-question {
+      padding: 18px 22px;
+      background: var(--lighter-bg);
+      font-weight: 600;
+      color: var(--accent);
+      font-size: 15px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: background 0.3s;
+    }
+    .faq-question:hover { background: #e0e0e0; }
+    .faq-question i { color: var(--secondary); font-size: 14px; }
+    .faq-answer {
+      padding: 16px 22px;
+      font-size: 15px;
+      color: var(--text);
+      line-height: 1.7;
+      display: none;
+    }
+    .faq-item.open .faq-answer { display: block; }
+    .faq-item.open .faq-question { background: var(--primary); color: var(--white); }
+    .faq-item.open .faq-question i { color: var(--secondary); }
+
+    /* ───────────── TESTIMONIALS ───────────── */
+    .testimonials { padding: 90px 0; background: var(--light-bg); }
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+      margin-top: 50px;
+    }
+    .testimonial-card {
+      background: var(--white);
+      border-radius: 8px;
+      padding: 32px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+      position: relative;
+    }
+    .testimonial-card::before {
+      content: '\201C';
+      font-size: 80px;
+      font-family: Georgia, serif;
+      color: var(--secondary);
+      opacity: 0.2;
+      position: absolute;
+      top: 10px; left: 20px;
+      line-height: 1;
+    }
+    .testimonial-text { color: var(--text); font-size: 15px; line-height: 1.8; margin-bottom: 22px; }
+    .testimonial-author { display: flex; align-items: center; gap: 14px; }
+    .testimonial-avatar {
+      width: 52px; height: 52px;
+      background: var(--primary);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      color: var(--white);
+      font-size: 20px;
+      font-weight: 700;
+    }
+    .testimonial-name { font-weight: 700; color: var(--accent); font-size: 15px; }
+    .testimonial-role { color: var(--text); font-size: 13px; }
+    .stars { color: var(--secondary); font-size: 13px; margin-bottom: 4px; }
+
+    /* ───────────── CTA ───────────── */
+    .cta {
+      background: linear-gradient(135deg, var(--primary) 0%, #1a6580 100%);
+      padding: 80px 0;
+      text-align: center;
+    }
+    .cta h2 { font-size: 42px; color: var(--white); font-weight: 700; margin-bottom: 14px; }
+    .cta p { color: rgba(255,255,255,0.75); font-size: 17px; max-width: 520px; margin: 0 auto 32px; }
+    .cta .btn-secondary { display: inline-flex; }
+
+    /* ───────────── FOOTER ───────────── */
+    footer { background: #0a2d38; padding: 60px 0 30px; }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1.5fr;
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+    .footer-brand .nav-logo { font-size: 24px; margin-bottom: 14px; display: block; }
+    .footer-brand p { color: rgba(255,255,255,0.55); font-size: 14px; line-height: 1.7; margin-bottom: 20px; }
+    .footer-social { display: flex; gap: 8px; }
+    .footer-col h4 {
+      color: var(--white);
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 18px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--secondary);
+      display: inline-block;
+    }
+    .footer-col ul { list-style: none; }
+    .footer-col ul li { margin-bottom: 10px; }
+    .footer-col ul li a { color: rgba(255,255,255,0.55); font-size: 14px; transition: color 0.3s; }
+    .footer-col ul li a:hover { color: var(--secondary); }
+    .footer-contact-item {
+      display: flex; gap: 12px;
+      margin-bottom: 14px;
+      align-items: flex-start;
+    }
+    .footer-contact-item i { color: var(--secondary); margin-top: 3px; font-size: 15px; }
+    .footer-contact-item span { color: rgba(255,255,255,0.55); font-size: 14px; line-height: 1.5; }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .footer-bottom p { color: rgba(255,255,255,0.4); font-size: 13px; }
+
+    /* ───────────── MOBILE MENU ───────────── */
+    @media (max-width: 768px) {
+      .topbar { display: none; }
+      .hamburger { display: block; }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0; right: 0;
+        background: var(--primary);
+        flex-direction: column;
+        padding: 20px;
+        gap: 4px;
+      }
+      .nav-links.open { display: flex; }
+      nav { position: relative; }
+      .hero .container { flex-direction: column; }
+      .hero-content { flex: 1; }
+      .hero-title { font-size: 36px; }
+      .hero-image { width: 100%; }
+      .about .container { flex-direction: column; }
+      .services-grid { grid-template-columns: 1fr; }
+      .stats .container { grid-template-columns: repeat(2, 1fr); }
+      .faq .container { flex-direction: column; }
+      .testimonials-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .section-title { font-size: 30px; }
+    }
+
+    @media (max-width: 500px) {
+      .hero-title { font-size: 28px; }
+      .stats .container { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-left">
+        <div class="topbar-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <span>1, My Address, My Street, Cape Town, SA</span>
+        </div>
+        <div class="topbar-item">
+          <i class="fas fa-phone-alt"></i>
+          <span>0724083316</span>
+        </div>
+        <div class="topbar-item">
+          <i class="fas fa-envelope"></i>
+          <span>info@nexabooks.co.za</span>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="container">
+      <a href="#" class="nav-logo">NeXa<span>books</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="#" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="nav-btn"><i class="fas fa-arrow-right"></i> Appointment</a>
+      </div>
+      <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-label">// Accounting & Bookkeeping</div>
+        <h1 class="hero-title">Professional <span>Financial</span> Services for Your Business</h1>
+        <p class="hero-desc">NeXabooks combines modern financial expertise with personalised service. We care for your books and your bottom line, delivering accurate results without compromise.</p>
+        <div class="hero-actions">
+          <a href="#services" class="btn-primary">Read More</a>
+          <a href="#contact" class="btn-secondary"><i class="fas fa-arrow-right"></i> Book a Consultation</a>
+        </div>
+        <div class="hero-badge">
+          <i class="fas fa-phone-alt"></i>
+          <div class="hero-badge-text">
+            <strong>Call Us Anytime</strong>
+            <span>0724083316</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-image-placeholder">
+          <i class="fas fa-calculator"></i>
+          <p>Hero image goes here</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-image">
+        <div class="about-img-box">
+          <i class="fas fa-chart-line"></i>
+        </div>
+      </div>
+      <div class="about-content">
+        <div class="section-label">// About Us</div>
+        <h2 class="section-title">Delivering the Best in Professional Accounting</h2>
+        <p class="about-desc">At NeXabooks, we go beyond surface-level bookkeeping to deliver a truly polished financial experience. Our team of qualified professionals uses up-to-date tools and best practices every time.</p>
+        <ul class="about-features">
+          <li><i class="fas fa-check-circle"></i> Accurate, timely financial reporting</li>
+          <li><i class="fas fa-check-circle"></i> Tax compliance and submission</li>
+          <li><i class="fas fa-check-circle"></i> Dedicated account manager</li>
+          <li><i class="fas fa-check-circle"></i> Transparent, fixed-fee pricing</li>
+        </ul>
+        <a href="#services" class="btn-secondary" style="display:inline-flex"><i class="fas fa-arrow-right"></i> Explore More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="section-header container">
+      <div class="section-label">// Services</div>
+      <h2 class="section-title">Connecting You to Quality Financial Services</h2>
+      <p class="section-desc">Our expert team delivers high-quality, reliable accounting services tailored to your needs — so you can focus on what matters most. With attention to detail, compliance knowledge, and a commitment to excellence, we keep your finances in order.</p>
+    </div>
+    <div class="container">
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-book"></i></div>
+          <h3>Bookkeeping</h3>
+          <p>Keep your financial records accurate, up-to-date, and stress-free with NeXabooks' expert monthly bookkeeping services.</p>
+          <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+          <h3>Tax Services</h3>
+          <p>Stay compliant and maximise your returns with our comprehensive individual and business tax preparation and submission services.</p>
+          <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-chart-pie"></i></div>
+          <h3>Financial Reporting</h3>
+          <p>Get clear, detailed financial statements and management reports that give you real insight into your business performance.</p>
+          <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-users"></i></div>
+          <h3>Payroll Processing</h3>
+          <p>Ensure your team gets paid accurately and on time every month, with full compliance with labour and tax regulations.</p>
+          <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-building"></i></div>
+          <h3>Company Registration</h3>
+          <p>Starting a new business? We handle your CIPC company registration and initial setup so you can hit the ground running.</p>
+          <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-search-dollar"></i></div>
+          <h3>VAT &amp; SARS Compliance</h3>
+          <p>Maintain a healthy standing with SARS through our VAT registration, returns, and ongoing compliance management services.</p>
+          <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="container">
+      <div class="stat-item">
+        <div class="stat-number">500<span>+</span></div>
+        <div class="stat-label">Satisfied Clients</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">10<span>k</span></div>
+        <div class="stat-label">Transactions Processed</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">15<span>+</span></div>
+        <div class="stat-label">Years of Experience</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">98<span>%</span></div>
+        <div class="stat-label">Client Retention Rate</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <div class="container">
+      <div class="faq-left">
+        <div class="section-label">// FAQ</div>
+        <h2 class="section-title">Find Help in Our Frequently Asked Questions</h2>
+        <p>Can't find what you're looking for? Get in touch with our team directly and we'll be happy to assist.</p>
+        <a href="#contact" class="btn-secondary" style="display:inline-flex"><i class="fas fa-arrow-right"></i> Contact Us</a>
+      </div>
+      <div class="faq-right">
+        <div class="faq-item open">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            What types of accounting services do you offer?
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            We provide a full range of small business and individual financial services, including bookkeeping, tax preparation, payroll processing, VAT returns, financial statements, and company registration.
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            Do you work with small businesses?
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            Absolutely. We specialise in helping small and medium-sized businesses get their finances in order. Whether you're a sole trader or a growing company, we have a package that fits your needs.
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            How do I book a consultation?
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            You can easily book online through our website or contact our team by phone or email. Choose your service, select a date and time, and we'll handle the rest!
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            Are your accountants qualified and registered?
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            Yes. All NeXabooks professionals are fully qualified, registered, and experienced — ensuring your books and compliance are in safe, capable hands.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">// Our Testimonials</div>
+        <h2 class="section-title">We Are Very Glad to Get Good Reviews</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">NeXabooks has completely transformed the way I manage my business finances. Their team is punctual, professional, and incredibly thorough. Every month my books are perfect and I always feel in control of my cash flow.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">MG</div>
+            <div>
+              <div class="testimonial-name">Marlene Gates</div>
+              <div class="testimonial-role">Business Owner</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">Switching to NeXabooks was the best decision I made for my company. Their tax advice saved me thousands, and their response time is second to none. I can finally focus on growing my business.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">BB</div>
+            <div>
+              <div class="testimonial-name">Bethany Bender</div>
+              <div class="testimonial-role">Entrepreneur</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">The payroll and VAT services are handled seamlessly every month. I never have to worry about SARS deadlines anymore. NeXabooks keeps everything compliant and stress-free for me.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">TK</div>
+            <div>
+              <div class="testimonial-name">Thabo Khumalo</div>
+              <div class="testimonial-role">Small Business Owner</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">Professional, reliable, and always on time. NeXabooks gives me the peace of mind knowing my financials are being managed by true experts. I highly recommend them to any business owner.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">SR</div>
+            <div>
+              <div class="testimonial-name">Sarah Rossouw</div>
+              <div class="testimonial-role">Sole Proprietor</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / CONTACT -->
+  <section class="cta" id="contact">
+    <div class="container">
+      <h2>Ready to Get Your Finances in Order?</h2>
+      <p>Book a free consultation today and let NeXabooks take the stress out of your bookkeeping and accounting.</p>
+      <a href="mailto:info@nexabooks.co.za" class="btn-secondary"><i class="fas fa-arrow-right"></i> Get a Free Estimate</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">NeXa<span>books</span></a>
+          <p>Professional accounting and bookkeeping services tailored for South African businesses. Accurate, reliable, and always on your side.</p>
+          <div class="footer-social">
+            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#">Bookkeeping</a></li>
+            <li><a href="#">Tax Services</a></li>
+            <li><a href="#">Payroll</a></li>
+            <li><a href="#">VAT &amp; SARS</a></li>
+            <li><a href="#">Company Registration</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <div class="footer-contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>1, My Address, My Street, Cape Town, SA</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone-alt"></i>
+            <span>0724083316</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>info@nexabooks.co.za</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 NeXabooks. All rights reserved.</p>
+        <p>Designed for NeXabooks</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    document.getElementById('hamburger').addEventListener('click', () => {
+      document.getElementById('navLinks').classList.toggle('open');
+    });
+
+    // FAQ accordion
+    function toggleFaq(el) {
+      const item = el.parentElement;
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      item.classList.add('open');
+    }
+
+    // Animated counters
+    function animateCounter(el) {
+      const target = parseInt(el.dataset.target);
+      const duration = 2000;
+      const step = target / (duration / 16);
+      let current = 0;
+      const timer = setInterval(() => {
+        current += step;
+        if (current >= target) { current = target; clearInterval(timer); }
+        el.textContent = Math.floor(current);
+      }, 16);
+    }
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.querySelectorAll('[data-target]').forEach(animateCounter);
+          observer.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.3 });
+
+    document.querySelectorAll('.stats').forEach(s => observer.observe(s));
+  </script>
+
+</body>
+</html>

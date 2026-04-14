@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BaCh Electrical Services | Licensed Electrician Durbanville & Northern Suburbs</title>
+    <meta name="description" content="BaCh Electrical Services - Licensed electrician in Durbanville, Cape Town. Electrical compliance certificates, geyser timers, prepaid meters, installations & repairs. 5-Star rated family business.">
+    <meta name="keywords" content="electrician Durbanville, electrical services Cape Town, electrical compliance certificate, COC certificate, geyser timer installation, prepaid meter installation, BaCh Electrical, licensed electrician Northern Suburbs">
+    <meta name="author" content="BaCh Electrical Services">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0a0e1a">
+    <link rel="canonical" href="https://bachelectrical.co.za">
+    <meta property="og:type" content="business.business">
+    <meta property="og:url" content="https://bachelectrical.co.za">
+    <meta property="og:title" content="BaCh Electrical Services | Licensed Electrician Durbanville">
+    <meta property="og:description" content="Family-run electrical contracting business serving Durbanville & Cape Town Northern Suburbs. 5-Star rated, fully licensed.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1200&q=80">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Electrician","name":"BaCh Electrical Services","telephone":"+27639876451","email":"info@bachelectrical.co.za","address":{"@type":"PostalAddress","streetAddress":"1 Njala Crescent","addressLocality":"Durbanville","addressRegion":"Western Cape","postalCode":"7550","addressCountry":"ZA"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"36"}}</script>
+    <script>tailwind.config={theme:{extend:{fontFamily:{sans:['Inter','sans-serif'],display:['Rajdhani','sans-serif']},colors:{volt:{500:'#FFD700'},navy:{950:'#0a0e1a'},electric:{500:'#06b6d4'}}}}}</script>
+    <style>
+        :root{--bg-primary:#0a0e1a;--bg-secondary:#111827;--accent-primary:#FFD700;--accent-secondary:#06b6d4;--font-display:'Rajdhani',sans-serif;--font-body:'Inter',sans-serif}
+        *{box-sizing:border-box}html{scroll-behavior:smooth}
+        body{font-family:var(--font-body);background:var(--bg-primary);color:#f9fafb;overflow-x:hidden;line-height:1.6;-webkit-font-smoothing:antialiased}
+        h1,h2,h3,h4,h5,h6{font-family:var(--font-display);font-weight:700;letter-spacing:.02em;line-height:1.2}
+        ::selection{background:rgba(255,215,0,.3);color:#f9fafb}
+        .hero-bg{background:linear-gradient(135deg,rgba(10,14,26,.97) 0%,rgba(17,24,39,.95) 50%,rgba(10,14,26,.98) 100%),url('https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1920&q=80');background-size:cover;background-position:center;background-attachment:fixed;min-height:100vh;position:relative}
+        .hero-bg::before{content:'';position:absolute;inset:0;background-image:linear-gradient(90deg,rgba(255,215,0,.03) 1px,transparent 1px),linear-gradient(rgba(255,215,0,.03) 1px,transparent 1px);background-size:80px 80px;pointer-events:none}
+        .hero-bg::after{content:'';position:absolute;inset:0;background:radial-gradient(circle at 20% 80%,rgba(255,215,0,.08) 0%,transparent 40%),radial-gradient(circle at 80% 20%,rgba(6,182,212,.06) 0%,transparent 40%);animation:electricPulse 6s ease-in-out infinite;pointer-events:none}
+        @keyframes electricPulse{0%,100%{opacity:.4}50%{opacity:.8}}
+        .circuit-lines{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+        .circuit-line{position:absolute;background:linear-gradient(90deg,transparent,rgba(255,215,0,.4),transparent);height:2px;animation:circuitFlow 4s linear infinite}
+        .circuit-line:nth-child(1){top:25%;left:-100%;width:50%}
+        .circuit-line:nth-child(2){top:60%;left:-100%;width:30%;animation-delay:1.5s}
+        .circuit-line:nth-child(3){top:80%;right:-100%;width:40%;animation:circuitFlowReverse 5s linear infinite;animation-delay:.5s}
+        @keyframes circuitFlow{0%{left:-50%}100%{left:150%}}
+        @keyframes circuitFlowReverse{0%{right:-50%}100%{right:150%}}
+        .glass-nav{background:rgba(10,14,26,.95);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,215,0,.1);transition:all .3s ease}
+        .glass-nav.scrolled{background:rgba(10,14,26,.98);box-shadow:0 4px 30px rgba(0,0,0,.5),0 0 20px rgba(255,215,0,.1)}
+        .nav-link{position:relative;color:#9ca3af;transition:color .15s ease}
+        .nav-link::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:2px;background:linear-gradient(90deg,var(--accent-primary),var(--accent-secondary));transition:width .3s ease}
+        .nav-link:hover{color:#f9fafb}.nav-link:hover::after{width:100%}
+        .btn-primary{background:linear-gradient(135deg,var(--accent-primary) 0%,#d97706 100%);color:var(--bg-primary);font-family:var(--font-display);font-weight:600;font-size:1.1rem;letter-spacing:.05em;transition:all .3s ease;position:relative;overflow:hidden;box-shadow:0 4px 15px rgba(255,215,0,.3)}
+        .btn-primary::before{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.3),transparent);transition:left .5s}
+        .btn-primary:hover::before{left:100%}.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(255,215,0,.5)}
+        .btn-secondary{background:transparent;border:2px solid rgba(255,215,0,.5);color:#f9fafb;font-family:var(--font-display);font-weight:600;transition:all .3s ease}
+        .btn-secondary:hover{background:rgba(255,215,0,.1);border-color:var(--accent-primary);box-shadow:0 0 20px rgba(255,215,0,.2)}
+        .service-card{background:rgba(17,24,39,.8);backdrop-filter:blur(10px);border:1px solid rgba(255,215,0,.1);border-radius:16px;transition:all .3s ease;position:relative;overflow:hidden}
+        .service-card::before{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,215,0,.05),transparent);transition:left .6s}
+        .service-card:hover::before{left:100%}.service-card:hover{transform:translateY(-8px);border-color:rgba(255,215,0,.3);box-shadow:0 20px 40px rgba(0,0,0,.4),0 0 30px rgba(255,215,0,.1)}
+        .icon-container{background:linear-gradient(135deg,rgba(255,215,0,.15) 0%,rgba(255,215,0,.05) 100%);border:1px solid rgba(255,215,0,.2)}
+        .testimonial-card{background:rgba(17,24,39,.9);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.05);border-radius:16px;transition:all .3s ease}
+        .testimonial-card:hover{transform:translateY(-5px);border-color:rgba(255,215,0,.2);box-shadow:0 15px 30px rgba(0,0,0,.3)}
+        .process-line{position:absolute;top:40px;left:0;width:0;height:3px;background:linear-gradient(90deg,var(--accent-primary),var(--accent-secondary));z-index:0;transition:width 2s ease-out;box-shadow:0 0 10px rgba(255,215,0,.3)}
+        .process-line.animate{width:100%}.step-number{background:linear-gradient(135deg,var(--accent-primary) 0%,#d97706 100%);color:var(--bg-primary);font-family:var(--font-display);font-weight:700;box-shadow:0 0 20px rgba(255,215,0,.4)}
+        .form-input{background:rgba(17,24,39,.8);border:1px solid rgba(255,255,255,.1);color:#f9fafb;transition:all .15s ease}
+        .form-input::placeholder{color:#6b7280}.form-input:focus{border-color:var(--accent-primary);box-shadow:0 0 0 3px rgba(255,215,0,.15);outline:none}
+        .form-input.error{border-color:#ef4444;background:rgba(239,68,68,.05)}.form-input.success{border-color:#10b981;background:rgba(16,185,129,.05)}
+        .floating{animation:floating 3s ease-in-out infinite}@keyframes floating{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+        .pulse-glow{animation:pulseGlow 2s ease-in-out infinite}@keyframes pulseGlow{0%,100%{box-shadow:0 0 0 0 rgba(255,215,0,.4)}50%{box-shadow:0 0 0 15px rgba(255,215,0,0)}}
+        .gradient-text-gold{background:linear-gradient(135deg,#FFD700 0%,#FFA500 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+        .stat-number{font-family:var(--font-display);font-variant-numeric:tabular-nums;background:linear-gradient(135deg,var(--accent-primary),#FFA500);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+        .emergency-badge{background:linear-gradient(135deg,rgba(239,68,68,.15),rgba(239,68,68,.05));border:1px solid rgba(239,68,68,.3);animation:emergencyPulse 2s infinite}@keyframes emergencyPulse{0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(239,68,68,.3)}50%{opacity:.9;box-shadow:0 0 0 10px rgba(239,68,68,0)}}
+        .skip-to-content{position:absolute;top:-40px;left:0;background:var(--accent-primary);color:var(--bg-primary);padding:8px 16px;text-decoration:none;z-index:100;transition:top .15s;font-weight:600}.skip-to-content:focus{top:0}
+        ::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg-primary)}::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--accent-primary),var(--accent-secondary));border-radius:5px}
+        .mobile-sticky-cta{display:none}@media(max-width:768px){.mobile-sticky-cta{display:flex;position:fixed;bottom:0;left:0;right:0;background:rgba(10,14,26,.98);padding:.75rem 1rem;box-shadow:0 -4px 20px rgba(0,0,0,.5);z-index:50;justify-content:space-between;gap:.75rem;border-top:1px solid rgba(255,215,0,.2)}body{padding-bottom:80px}}
+        #backToTop{background:linear-gradient(135deg,var(--accent-primary),#d97706);color:var(--bg-primary);transition:all .3s ease}#backToTop:hover{transform:translateY(-3px);box-shadow:0 5px 20px rgba(255,215,0,.4)}
+        .area-card{background:rgba(17,24,39,.6);border:1px solid rgba(255,255,255,.05);transition:all .3s ease}.area-card:hover{background:rgba(255,215,0,.05);border-color:rgba(255,215,0,.2);transform:translateY(-3px)}
+        .pricing-box{background:linear-gradient(135deg,rgba(255,215,0,.08) 0%,rgba(6,182,212,.05) 100%);border:1px solid rgba(255,215,0,.15)}
+        @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+        *:focus-visible{outline:2px solid var(--accent-primary);outline-offset:2px}
+    </style>
+</head>
+<body class="antialiased">
+    <a href="#main-content" class="skip-to-content">Skip to main content</a>
+    <nav id="navbar" class="fixed w-full z-50 glass-nav" role="navigation">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center gap-3 cursor-pointer" onclick="window.scrollTo(0,0)">
+                    <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-volt-500 to-yellow-600 flex items-center justify-center">
+                        <i class="fas fa-bolt text-gray-900 text-xl"></i>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-xl font-display font-bold text-white tracking-wide">BaCh Electrical</span>
+                        <span class="text-xs text-yellow-500 font-semibold tracking-wider">DURBANVILLE</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="nav-link font-medium">Home</a>
+                    <a href="#services" class="nav-link font-medium">Services</a>
+                    <a href="#about" class="nav-link font-medium">About</a>
+                    <a href="#testimonials" class="nav-link font-medium">Reviews</a>
+                    <a href="#contact" class="btn-primary px-6 py-2.5 rounded-lg">Get Quote</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden text-gray-400 hover:text-yellow-500 p-2">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-900 border-t border-white/10">
+            <div class="px-4 py-4 space-y-2">
+                <a href="#home" class="block px-3 py-2 text-gray-300 hover:text-yellow-500">Home</a>
+                <a href="#services" class="block px-3 py-2 text-gray-300 hover:text-yellow-500">Services</a>
+                <a href="#about" class="block px-3 py-2 text-gray-300 hover:text-yellow-500">About</a>
+                <a href="#testimonials" class="block px-3 py-2 text-gray-300 hover:text-yellow-500">Reviews</a>
+                <a href="#contact" class="block px-3 py-2 text-yellow-500 font-bold">Get Quote</a>
+            </div>
+        </div>
+    </nav>
+    <main id="main-content">
+        <section id="home" class="hero-bg min-h-screen flex items-center justify-center pt-20" role="banner">
+            <div class="circuit-lines"><div class="circuit-line"></div><div class="circuit-line"></div><div class="circuit-line"></div></div>
+            <div class="absolute inset-0 overflow-hidden pointer-events-none">
+                <div class="absolute top-20 left-10 w-72 h-72 bg-yellow-500/10 rounded-full blur-3xl animate-pulse"></div>
+                <div class="absolute bottom-20 right-10 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl animate-pulse" style="animation-delay:1s"></div>
+            </div>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+                <div data-aos="fade-up">
+                    <div class="inline-block mb-6 px-4 py-2 bg-yellow-500/10 backdrop-blur-sm rounded-full text-yellow-500 text-sm font-semibold border border-yellow-500/30">
+                        <i class="fas fa-star mr-2"></i>5-Star Rated Family Business
+                    </div>
+                    <h1 class="text-5xl md:text-7xl font-display font-bold text-white mb-6 reveal">Licensed Electrician<br><span class="gradient-text-gold">Durbanville & Beyond</span></h1>
+                    <p class="text-xl md:text-2xl text-gray-300 mb-10 max-w-3xl mx-auto reveal">BaCh Electrical Services: Your trusted partner for compliance certificates, geyser timers, prepaid meters, and all electrical installations. Expert, prompt, affordable, and neat service guaranteed.</p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center reveal">
+                        <a href="#contact" class="btn-primary px-8 py-4 rounded-lg font-bold flex items-center gap-2 pulse-glow">Request Free Quote<i class="fas fa-arrow-right"></i></a>
+                        <a href="tel:+27639876451" class="btn-secondary px-8 py-4 rounded-lg font-bold flex items-center gap-2"><i class="fas fa-phone-alt"></i><span class="hidden sm:inline">063 987 6451</span><span class="sm:hidden">Call Now</span></a>
+                    </div>
+                    <div class="mt-12 flex flex-wrap justify-center gap-4 reveal">
+                        <div class="flex items-center gap-2 bg-white/5 px-4 py-2 rounded-full border border-white/10"><i class="fas fa-certificate text-yellow-500"></i><span class="text-gray-300 text-sm">Licensed & Registered</span></div>
+                        <div class="flex items-center gap-2 bg-white/5 px-4 py-2 rounded-full border border-white/10"><i class="fas fa-shield-alt text-cyan-500"></i><span class="text-gray-300 text-sm">OHS Compliant</span></div>
+                        <div class="flex items-center gap-2 bg-white/5 px-4 py-2 rounded-full border border-white/10"><i class="fas fa-home text-yellow-500"></i><span class="text-gray-300 text-sm">Family Run Business</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce text-yellow-500/70"><i class="fas fa-chevron-down text-2xl"></i></div>
+        </section>
+        <section class="py-12 bg-gradient-to-b from-gray-900 to-gray-800 border-b-2 border-yellow-500/20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                    <div data-aos="fade-up"><div class="text-4xl md:text-5xl font-bold stat-number" data-target="36">0</div><div class="text-sm text-gray-400 mt-1">5-Star Reviews</div></div>
+                    <div data-aos="fade-up" data-aos-delay="100"><div class="text-4xl md:text-5xl font-bold stat-number" data-target="100">0</div><div class="text-sm text-gray-400 mt-1">% Licensed & Insured</div></div>
+                    <div data-aos="fade-up" data-aos-delay="200"><div class="text-4xl md:text-5xl font-bold stat-number" data-target="7">0</div><div class="text-sm text-gray-400 mt-1">Days/Week Available</div></div>
+                    <div data-aos="fade-up" data-aos-delay="300"><div class="text-4xl md:text-5xl font-bold stat-number" data-target="2">0</div><div class="text-sm text-gray-400 mt-1">Year COC Validity</div></div>
+                </div>
+            </div>
+        </section>
+        <section id="services" class="py-24 bg-gray-950 relative">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <span class="inline-block px-4 py-1 bg-yellow-500/10 text-yellow-500 text-sm font-semibold rounded-full mb-4 border border-yellow-500/20">Our Services</span>
+                    <h2 class="text-4xl md:text-5xl font-display font-bold text-white mb-4">Comprehensive Electrical Solutions</h2>
+                    <p class="text-xl text-gray-400 max-w-2xl mx-auto">From compliance certificates to energy-saving installations, we handle all your electrical needs with expertise and professionalism.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <article class="service-card p-8" data-aos="fade-up" data-aos-delay="100">
+                        <div class="icon-container w-16 h-16 rounded-2xl flex items-center justify-center text-yellow-500 text-3xl mb-6 floating"><i class="fas fa-file-contract"></i></div>
+                        <h4 class="text-2xl font-display font-bold text-white mb-3">Electrical Compliance Certificates (COC)</h4>
+                        <p class="text-gray-400 mb-6">Legal compliance certificates required for property sales and transfers. Full inspection, testing, and certification according to SANS 10142-1.</p>
+                        <ul class="space-y-2 mb-6 text-sm text-gray-400">
+                            <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow-500"></i>Property transfer compliance</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow-500"></i>2-year validity guarantee</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow-500"></i>Full test report included</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow-500"></i>Remedial work if needed</li>
+                        </ul>
+                        <button onclick="BaChApp.scrollToContact('Electrical Compliance Certificate (COC)')" class="text-yellow-500 font-semibold hover:text-yellow-400 flex items-center gap-2">Get COC Quote<i class="fas fa-arrow-right"></i></button>
+                    </article>
+                    <article class="service-card p-8" data-aos="fade-up" data-aos-delay="200">
+                        <div class="icon-container w-16 h-16 rounded-2xl flex items-center justify-center text-yellow-500 text-3xl mb-6 floating" style="animation-delay:.5s"><i class="fas fa-clock"></i></div>
+                        <h4 class="text-2xl font-display font-bold text-white mb-3">Geyser Timer Installation</h4>
+                        <p class="text-gray-400 mb-6">Reduce electricity bills with professional geyser timer installation. Program your geyser to heat water only when needed.</p>
+                        <ul class="space-y-2 mb-6 text-sm text-gray-400">
+                            <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow-500"></i>Digital programmable timers</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow-500"></i>Significant electricity savings</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow-500"></i>Professional installation</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow-500"></i>All brands supported</li>
+                        </ul>
+                        <button onclick="BaChApp.scrollToContact('Geyser Timer Installation')" class="text-yellow-500 font-semibold hover:text-yellow-400 flex items-center gap-2">Install Timer<i class="fas fa-arrow-right"></i></button>
+                    </article>
+                    <article class="service-card p-8" data-aos="fade-up" data-aos-delay="300">
+                        <div class="icon-container w-16 h-16 rounded-2xl flex items-center justify-center text-yellow-500 text-3xl mb-6 floating" style="animation-delay:1s"><i class="fas fa-credit-card"></i></div>
+                        <h4 class="text-2xl font-display font-bold text-white mb-3">Prepaid Meter Installation</h4>
+                        <p class="text-gray-400 mb-6">Take control of electricity consumption with prepaid sub-metering. Ideal for rental properties, granny flats, and separate units.</p>
+                        <ul class="space-y-2 mb-6 text-sm text-gray-400">
+                            <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow-500"></i>Sub-metering for rentals</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow-500"></i>Landlord/tenant metering</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow-500"></i>Professional installation</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow-500"></i>Multiple unit setups</li>
+                        </ul>
+                        <button onclick="BaChApp.scrollToContact('Prepaid Meter Installation')" class="text-yellow-500 font-semibold hover:text-yellow-400 flex items-center gap-2">Install Meter<i class="fas fa-arrow-right"></i></button>
+                    </article>
+                    <article class="service-card p-8" data-aos="fade-up" data-aos-delay="400">
+                        <div class="icon-container w-16 h-16 rounded-2xl flex items-center justify-center text-yellow-500 text-3xl mb-6 floating" style="animation-delay:1.5s"><i class="fas fa-tools"></i></div>
+                        <h4 class="text-2xl font-display font-bold text-white mb-3">General Electrical Repairs</h4>
+                        <p class="text-gray-400 mb-6">Expert troubleshooting and repairs for all electrical issues. From tripping DB boards to faulty wiring, we diagnose and fix problems efficiently.</p>
+                        <ul class="space-y-2 mb-6 text-sm text-gray-400">
+                            <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow-500"></i>Circuit breaker repairs</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow-500"></i>Fault finding & diagnosis</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow-500"></i>Socket & switch repairs</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow-500"></i>Emergency call-outs</li>
+                        </ul>
+                        <button onclick="BaChApp.scrollToContact('General Electrical Repairs')" class="text-yellow-500 font-semibold hover:text-yellow-400 flex items-center gap-2">Book Repair<i class="fas fa-arrow-right"></i></button>
+                    </article>
+                    <article class="service-card p-8" data-aos="fade-up" data-aos-delay="500">
+                        <div class="icon-container w-16 h-16 rounded-2xl flex items-center justify-center text-yellow-500 text-3xl mb-6 floating" style="animation-delay:2s"><i class="fas fa-home"></i></div>
+                        <h4 class="text-2xl font-display font-bold text-white mb-3">New Installations</h4>
+                        <p class="text-gray-400 mb-6">Complete electrical installations for new builds, renovations, and extensions. From wiring to lighting design, we ensure safe, compliant systems.</p>
+                        <ul class="space-y-2 mb-6 text-sm text-gray-400">
+                            <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow-500"></i>New home wiring</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow-500"></i>Renovation wiring</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow-500"></i>Lighting installation</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow-500"></i>DB board upgrades</li>
+                        </ul>
+                        <button onclick="BaChApp.scrollToContact('New Installation')" class="text-yellow-500 font-semibold hover:text-yellow-400 flex items-center gap-2">Start Project<i class="fas fa-arrow-right"></i></button>
+                    </article>
+                    <article class="service-card p-8" data-aos="fade-up" data-aos-delay="600">
+                        <div class="icon-container w-16 h-16 rounded-2xl flex items-center justify-center text-yellow-500 text-3xl mb-6 floating" style="animation-delay:2.5s"><i class="fas fa-search"></i></div>
+                        <h4 class="text-2xl font-display font-bold text-white mb-3">Safety Inspections</h4>
+                        <p class="text-gray-400 mb-6">Comprehensive electrical safety inspections to identify potential hazards before they become dangerous. Recommended for older properties.</p>
+                        <ul class="space-y-2 mb-6 text-sm text-gray-400">
+                            <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow-500"></i>Full safety audit</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow-500"></i>Hazard identification</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow-500"></i>Compliance checking</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow-500"></i>Detailed report provided</li>
+                        </ul>
+                        <button onclick="BaChApp.scrollToContact('Safety Inspection')" class="text-yellow-500 font-semibold hover:text-yellow-400 flex items-center gap-2">Book Inspection<i class="fas fa-arrow-right"></i></button>
+                    </article>
+                </div>
+                <div class="mt-12 p-8 rounded-2xl pricing-box" data-aos="fade-up">
+                    <div class="flex flex-col md:flex-row items-center gap-6">
+                        <div class="w-16 h-16 bg-gradient-to-br from-yellow-500 to-yellow-600 rounded-full flex items-center justify-center text-gray-900 text-2xl"><i class="fas fa-tag"></i></div>
+                        <div class="flex-grow text-center md:text-left">
+                            <h3 class="text-2xl font-display font-bold text-white mb-2">Transparent Pricing</h3>
+                            <p class="text-gray-400">COC Certificates from R850 | Geyser Timers from R850 installed | Prepaid Meters from R1,500. Contact us for a detailed quote.</p>
+                        </div>
+                        <a href="#contact" class="btn-primary px-6 py-3 rounded-lg font-bold">Get Detailed Quote<i class="fas fa-arrow-right ml-2"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="about" class="py-24 bg-gradient-to-br from-gray-900 to-gray-950 relative overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                    <div data-aos="fade-right">
+                        <span class="inline-block px-4 py-1 bg-yellow-500/10 text-yellow-500 text-sm font-semibold rounded-full mb-4 border border-yellow-500/20">About Us</span>
+                        <h2 class="text-4xl md:text-5xl font-display font-bold text-white mb-6">Family-Run Electrical Excellence</h2>
+                        <p class="text-lg text-gray-400 mb-6">BaCh Electrical Services is a family-run electrical contracting business based in Durbanville, Cape Town. Led by licensed electrician Barry Bredenkamp, we bring years of experience and a commitment to excellence to every job.</p>
+                        <p class="text-lg text-gray-400 mb-8">We specialize in electrical compliance certificates (COC), geyser timer installations, prepaid meter installations, and general electrical repairs.</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div class="flex items-start gap-4 p-4 rounded-xl bg-white/5 border border-white/10 hover:border-yellow-500/30 transition-all"><div class="w-12 h-12 bg-yellow-500/10 rounded-full flex items-center justify-center text-yellow-500 flex-shrink-0"><i class="fas fa-user-tie"></i></div><div><h4 class="font-display font-bold text-white">Licensed Professional</h4><p class="text-sm text-gray-400">Fully registered & insured</p></div></div>
+                            <div class="flex items-start gap-4 p-4 rounded-xl bg-white/5 border border-white/10 hover:border-yellow-500/30 transition-all"><div class="w-12 h-12 bg-yellow-500/10 rounded-full flex items-center justify-center text-yellow-500 flex-shrink-0"><i class="fas fa-bolt"></i></div><div><h4 class="font-display font-bold text-white">Rapid Response</h4><p class="text-sm text-gray-400">Quick, reliable service</p></div></div>
+                            <div class="flex items-start gap-4 p-4 rounded-xl bg-white/5 border border-white/10 hover:border-yellow-500/30 transition-all"><div class="w-12 h-12 bg-yellow-500/10 rounded-full flex items-center justify-center text-yellow-500 flex-shrink-0"><i class="fas fa-hand-holding-usd"></i></div><div><h4 class="font-display font-bold text-white">Affordable Rates</h4><p class="text-sm text-gray-400">Competitive pricing</p></div></div>
+                            <div class="flex items-start gap-4 p-4 rounded-xl bg-white/5 border border-white/10 hover:border-yellow-500/30 transition-all"><div class="w-12 h-12 bg-yellow-500/10 rounded-full flex items-center justify-center text-yellow-500 flex-shrink-0"><i class="fas fa-broom"></i></div><div><h4 class="font-display font-bold text-white">Neat & Tidy</h4><p class="text-sm text-gray-400">Clean workmanship</p></div></div>
+                        </div>
+                    </div>
+                    <div class="relative" data-aos="fade-left">
+                        <div class="absolute -inset-4 bg-gradient-to-r from-yellow-500/20 to-cyan-500/20 rounded-3xl opacity-30 blur-2xl"></div>
+                        <div class="relative bg-gray-800 rounded-3xl overflow-hidden shadow-2xl border border-white/10">
+                            <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80" alt="Electrician at work" class="w-full h-full object-cover" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27800%27%20height=%27600%27%3E%3Crect%20fill=%27%23111827%27%20width=%27800%27%20height=%27600%27/%3E%3Ctext%20x=%2750%25%27%20y=%2750%25%27%20text-anchor=%27middle%27%20fill=%27%23FFD700%27%20font-family=%27Rajdhani%27%20font-size=%2724%27%20font-weight=%27bold%27%3EBaCh%20Electrical%3C/text%3E%3C/svg%3E'">
+                            <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-gray-900/90 to-transparent p-8">
+                                <div class="flex items-center gap-4">
+                                    <div class="text-4xl font-display font-bold text-yellow-500 stat-number" data-target="5">0</div>
+                                    <div class="text-sm text-gray-300">Star Rating<br>36+ Reviews</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="absolute -bottom-6 -left-6 bg-gray-900 p-4 rounded-2xl shadow-xl border border-yellow-500/20" data-aos="zoom-in" data-aos-delay="300">
+                            <div class="flex items-center gap-3">
+                                <div class="flex text-yellow-500 text-sm"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                <span class="font-display font-bold text-white">5.0/5 Rating</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="process" class="py-24 bg-gray-950 relative">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <span class="inline-block px-4 py-1 bg-yellow-500/10 text-yellow-500 text-sm font-semibold rounded-full mb-4 border border-yellow-500/20">How We Work</span>
+                    <h2 class="text-4xl md:text-5xl font-display font-bold text-white mb-4">Our Simple Process</h2>
+                    <p class="text-xl text-gray-400 max-w-2xl mx-auto">From quote to completion, we make electrical work straightforward and stress-free.</p>
+                </div>
+                <div class="relative">
+                    <div class="process-line hidden md:block" id="processLine"></div>
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative z-10">
+                        <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                            <div class="step-number w-20 h-20 rounded-full flex items-center justify-center text-2xl mx-auto mb-6 relative"><span class="relative z-10">1</span><div class="absolute -top-2 -right-2 w-8 h-8 bg-cyan-500 rounded-full flex items-center justify-center text-white text-xs"><i class="fas fa-phone"></i></div></div>
+                            <h4 class="text-xl font-display font-bold text-white mb-2">Contact Us</h4>
+                            <p class="text-gray-400 text-sm">Call, WhatsApp, or fill out our form. We'll discuss your needs and schedule a convenient time.</p>
+                        </div>
+                        <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                            <div class="w-20 h-20 bg-gray-800 border-4 border-yellow-500/50 rounded-full flex items-center justify-center text-yellow-500 text-2xl font-bold mx-auto mb-6">2</div>
+                            <h4 class="text-xl font-display font-bold text-white mb-2">Free Quote</h4>
+                            <p class="text-gray-400 text-sm">We assess the work required and provide a transparent, no-obligation quote upfront.</p>
+                        </div>
+                        <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+                            <div class="w-20 h-20 bg-gray-800 border-4 border-yellow-500/50 rounded-full flex items-center justify-center text-yellow-500 text-2xl font-bold mx-auto mb-6">3</div>
+                            <h4 class="text-xl font-display font-bold text-white mb-2">Professional Work</h4>
+                            <p class="text-gray-400 text-sm">Our licensed electrician arrives on time, completes the work efficiently, and cleans up after.</p>
+                        </div>
+                        <div class="text-center" data-aos="fade-up" data-aos-delay="400">
+                            <div class="step-number w-20 h-20 rounded-full flex items-center justify-center text-2xl mx-auto mb-6">4</div>
+                            <h4 class="text-xl font-display font-bold text-white mb-2">Certificate & Warranty</h4>
+                            <p class="text-gray-400 text-sm">Receive your COC or completion certificate with our workmanship guarantee.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-24 bg-gray-950">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <span class="inline-block px-4 py-1 bg-yellow-500/10 text-yellow-500 text-sm font-semibold rounded-full mb-4 border border-yellow-500/20">Service Areas</span>
+                    <h2 class="text-4xl md:text-5xl font-display font-bold text-white mb-4">Serving Cape Town's Northern Suburbs</h2>
+                    <p class="text-xl text-gray-400 max-w-2xl mx-auto">Based in Durbanville, we provide prompt electrical services throughout the surrounding areas.</p>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                    <div class="area-card p-6 rounded-2xl text-center" data-aos="fade-up" data-aos-delay="100"><i class="fas fa-map-marker-alt text-3xl text-yellow-500 mb-3"></i><h4 class="font-display font-bold text-white">Durbanville</h4><p class="text-sm text-gray-400">Primary Location</p></div>
+                    <div class="area-card p-6 rounded-2xl text-center" data-aos="fade-up" data-aos-delay="150"><i class="fas fa-map-marker-alt text-3xl text-yellow-500 mb-3"></i><h4 class="font-display font-bold text-white">Bellville</h4><p class="text-sm text-gray-400">Full Service</p></div>
+                    <div class="area-card p-6 rounded-2xl text-center" data-aos="fade-up" data-aos-delay="200"><i class="fas fa-map-marker-alt text-3xl text-yellow-500 mb-3"></i><h4 class="font-display font-bold text-white">Brackenfell</h4><p class="text-sm text-gray-400">Full Service</p></div>
+                    <div class="area-card p-6 rounded-2xl text-center" data-aos="fade-up" data-aos-delay="250"><i class="fas fa-map-marker-alt text-3xl text-yellow-500 mb-3"></i><h4 class="font-display font-bold text-white">Kraaifontein</h4><p class="text-sm text-gray-400">Full Service</p></div>
+                    <div class="area-card p-6 rounded-2xl text-center" data-aos="fade-up" data-aos-delay="300"><i class="fas fa-map-marker-alt text-3xl text-cyan-500 mb-3"></i><h4 class="font-display font-bold text-white">Kuils River</h4><p class="text-sm text-gray-400">Available</p></div>
+                    <div class="area-card p-6 rounded-2xl text-center" data-aos="fade-up" data-aos-delay="350"><i class="fas fa-map-marker-alt text-3xl text-cyan-500 mb-3"></i><h4 class="font-display font-bold text-white">Welgemoed</h4><p class="text-sm text-gray-400">Available</p></div>
+                    <div class="area-card p-6 rounded-2xl text-center" data-aos="fade-up" data-aos-delay="400"><i class="fas fa-map-marker-alt text-3xl text-cyan-500 mb-3"></i><h4 class="font-display font-bold text-white">Rondebosch</h4><p class="text-sm text-gray-400">Available</p></div>
+                    <div class="area-card p-6 rounded-2xl text-center" data-aos="fade-up" data-aos-delay="450"><i class="fas fa-map-marker-alt text-3xl text-cyan-500 mb-3"></i><h4 class="font-display font-bold text-white">Greater Cape Town</h4><p class="text-sm text-gray-400">By Arrangement</p></div>
+                </div>
+            </div>
+        </section>
+        <section id="testimonials" class="py-24 bg-gradient-to-b from-gray-900 to-gray-950">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <span class="inline-block px-4 py-1 bg-yellow-500/10 text-yellow-500 text-sm font-semibold rounded-full mb-4 border border-yellow-500/20">Testimonials</span>
+                    <h2 class="text-4xl md:text-5xl font-display font-bold text-white mb-4">What Our Clients Say</h2>
+                    <p class="text-xl text-gray-400">Trusted by homeowners, landlords, and businesses across Durbanville and the Northern Suburbs.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <article class="testimonial-card p-8 relative" data-aos="fade-up" data-aos-delay="100">
+                        <div class="text-yellow-500/30 text-4xl absolute top-4 right-4"><i class="fas fa-quote-right"></i></div>
+                        <div class="flex items-center gap-2 mb-4"><span class="px-2 py-1 bg-yellow-500/10 text-yellow-500 text-xs font-semibold rounded border border-yellow-500/20">COC Certificate</span><div class="flex text-yellow-500 text-sm"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div></div>
+                        <p class="text-gray-300 mb-6 italic">"Barry provided excellent service for our property transfer COC. He was thorough, professional, and explained everything clearly. The certificate was issued promptly and the price was fair. Highly recommend!"</p>
+                        <div class="flex items-center gap-4"><div class="w-12 h-12 bg-yellow-500/10 rounded-full flex items-center justify-center text-yellow-500 font-bold border border-yellow-500/20">SJ</div><div><h5 class="font-display font-bold text-white">Sarah Johnson</h5><p class="text-sm text-gray-400">Homeowner • Durbanville</p></div></div>
+                    </article>
+                    <article class="testimonial-card p-8 relative" data-aos="fade-up" data-aos-delay="200">
+                        <div class="text-yellow-500/30 text-4xl absolute top-4 right-4"><i class="fas fa-quote-right"></i></div>
+                        <div class="flex items-center gap-2 mb-4"><span class="px-2 py-1 bg-yellow-500/10 text-yellow-500 text-xs font-semibold rounded border border-yellow-500/20">Geyser Timer</span><div class="flex text-yellow-500 text-sm"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div></div>
+                        <p class="text-gray-300 mb-6 italic">"Had a geyser timer installed by BaCh Electrical. Barry was punctual, neat, and the installation was done perfectly. Already seeing savings on our electricity bill! Great advice on the best timer for our needs."</p>
+                        <div class="flex items-center gap-4"><div class="w-12 h-12 bg-yellow-500/10 rounded-full flex items-center justify-center text-yellow-500 font-bold border border-yellow-500/20">MP</div><div><h5 class="font-display font-bold text-white">Mark Peters</h5><p class="text-sm text-gray-400">Homeowner • Bellville</p></div></div>
+                    </article>
+                    <article class="testimonial-card p-8 relative" data-aos="fade-up" data-aos-delay="300">
+                        <div class="text-yellow-500/30 text-4xl absolute top-4 right-4"><i class="fas fa-quote-right"></i></div>
+                        <div class="flex items-center gap-2 mb-4"><span class="px-2 py-1 bg-yellow-500/10 text-yellow-500 text-xs font-semibold rounded border border-yellow-500/20">Prepaid Meter</span><div class="flex text-yellow-500 text-sm"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div></div>
+                        <p class="text-gray-300 mb-6 italic">"BaCh Electrical installed prepaid meters for our rental property. Professional service from start to finish, competitive pricing, and all the paperwork handled correctly. Makes managing tenant electricity so much easier!"</p>
+                        <div class="flex items-center gap-4"><div class="w-12 h-12 bg-yellow-500/10 rounded-full flex items-center justify-center text-yellow-500 font-bold border border-yellow-500/20">DV</div><div><h5 class="font-display font-bold text-white">Deon Venter</h5><p class="text-sm text-gray-400">Landlord • Brackenfell</p></div></div>
+                    </article>
+                </div>
+                <div class="mt-16 flex flex-wrap justify-center items-center gap-8" data-aos="fade-up">
+                    <div class="flex items-center gap-2 text-gray-500 font-semibold hover:text-yellow-500 transition-colors"><i class="fas fa-certificate text-2xl"></i><span>Licensed Electrician</span></div>
+                    <div class="flex items-center gap-2 text-gray-500 font-semibold hover:text-yellow-500 transition-colors"><i class="fas fa-shield-alt text-2xl"></i><span>Fully Insured</span></div>
+                    <div class="flex items-center gap-2 text-gray-500 font-semibold hover:text-yellow-500 transition-colors"><i class="fas fa-check-circle text-2xl"></i><span>OHS Compliant</span></div>
+                    <div class="flex items-center gap-2 text-gray-500 font-semibold hover:text-yellow-500 transition-colors"><i class="fas fa-star text-2xl"></i><span>5-Star Rated</span></div>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="py-24 relative" style="background:linear-gradient(135deg,rgba(10,14,26,.98) 0%,rgba(17,24,39,.97) 100%),url('https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1920&q=80');background-size:cover;background-position:center;">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                    <div data-aos="fade-right">
+                        <span class="inline-block px-4 py-1 bg-yellow-500/10 text-yellow-500 text-sm font-semibold rounded-full mb-4 border border-yellow-500/20">Get In Touch</span>
+                        <h2 class="text-4xl md:text-5xl font-display font-bold mb-6 text-white">Request Your Free Quote</h2>
+                        <p class="text-gray-400 text-lg mb-8">Ready to get your electrical work done right? Contact BaCh Electrical Services today for a free, no-obligation quote.</p>
+                        <div class="space-y-6">
+                            <div class="flex items-start gap-4 p-4 rounded-xl bg-white/5 border border-white/10"><div class="w-12 h-12 bg-yellow-500/10 rounded-lg flex items-center justify-center text-yellow-500 text-xl flex-shrink-0"><i class="fas fa-map-marker-alt"></i></div><div><h4 class="font-display font-bold text-lg text-white">Address</h4><p class="text-gray-400">1 Njala Crescent<br>Durbanville, Cape Town, 7550</p><a href="https://maps.google.com/?q=1+Njala+Crescent+Durbanville" target="_blank" class="text-yellow-500 hover:text-yellow-400 text-sm">Get Directions <i class="fas fa-external-link-alt text-xs ml-1"></i></a></div></div>
+                            <div class="flex items-start gap-4 p-4 rounded-xl bg-white/5 border border-white/10"><div class="w-12 h-12 bg-green-500/10 rounded-lg flex items-center justify-center text-green-500 text-xl flex-shrink-0"><i class="fas fa-phone-alt"></i></div><div><h4 class="font-display font-bold text-lg text-white">Phone / WhatsApp</h4><a href="tel:+27639876451" class="text-gray-400 hover:text-yellow-500 text-lg">063 987 6451</a><p class="text-sm text-gray-500 mt-1">Mon-Sat: 8:00 AM - 8:00 PM<br>Sun: 8:00 AM - 2:00 PM</p></div></div>
+                            <div class="flex items-start gap-4 p-4 rounded-xl bg-white/5 border border-white/10"><div class="w-12 h-12 bg-cyan-500/10 rounded-lg flex items-center justify-center text-cyan-500 text-xl flex-shrink-0"><i class="fas fa-envelope"></i></div><div><h4 class="font-display font-bold text-lg text-white">Email</h4><a href="mailto:info@bachelectrical.co.za" class="text-gray-400 hover:text-yellow-500">info@bachelectrical.co.za</a><p class="text-sm text-gray-500 mt-1">We reply within 24 hours</p></div></div>
+                        </div>
+                        <div class="mt-8 inline-flex items-center gap-3 emergency-badge rounded-lg px-4 py-3"><i class="fas fa-exclamation-circle text-red-500 text-xl"></i><div><p class="font-bold text-red-400">Electrical Emergency?</p><p class="text-sm text-red-300">Call us now - 063 987 6451</p></div></div>
+                    </div>
+                    <div class="bg-gray-900 rounded-2xl p-8 shadow-2xl border border-white/10" data-aos="fade-left">
+                        <h4 class="text-2xl font-display font-bold mb-2 text-white">Request a Quote</h4>
+                        <p class="text-gray-400 mb-6 text-sm">Fill in your details and we'll get back to you within 24 hours.</p>
+                        <form id="contactForm" class="space-y-4" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+                            <input type="text" name="_gotcha" class="hidden" tabindex="-1" autocomplete="off">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div><label for="firstName" class="block text-sm text-gray-400 mb-1">First Name <span class="text-red-500">*</span></label><input type="text" id="firstName" name="firstName" required class="form-input w-full px-4 py-3 rounded-lg" placeholder="John"><p class="text-red-500 text-xs mt-1 hidden" id="firstName-error">Please enter your first name</p></div>
+                                <div><label for="lastName" class="block text-sm text-gray-400 mb-1">Last Name <span class="text-red-500">*</span></label><input type="text" id="lastName" name="lastName" required class="form-input w-full px-4 py-3 rounded-lg" placeholder="Doe"><p class="text-red-500 text-xs mt-1 hidden" id="lastName-error">Please enter your last name</p></div>
+                            </div>
+                            <div><label for="email" class="block text-sm text-gray-400 mb-1">Email <span class="text-red-500">*</span></label><input type="email" id="email" name="email" required class="form-input w-full px-4 py-3 rounded-lg" placeholder="john@example.com"><p class="text-red-500 text-xs mt-1 hidden" id="email-error">Please enter a valid email</p></div>
+                            <div><label for="phone" class="block text-sm text-gray-400 mb-1">Phone Number</label><input type="tel" id="phone" name="phone" class="form-input w-full px-4 py-3 rounded-lg" placeholder="063 987 6451"></div>
+                            <div><label for="serviceSelect" class="block text-sm text-gray-400 mb-1">Service Required <span class="text-red-500">*</span></label><select id="serviceSelect" name="service" required class="form-input w-full px-4 py-3 rounded-lg bg-gray-900"><option value="" disabled selected>Select service...</option><option value="Electrical Compliance Certificate (COC)">Electrical Compliance Certificate (COC)</option><option value="Geyser Timer Installation">Geyser Timer Installation</option><option value="Prepaid Meter Installation">Prepaid Meter Installation</option><option value="General Electrical Repairs">General Electrical Repairs</option><option value="New Installation">New Installation</option><option value="Safety Inspection">Safety Inspection</option><option value="Other">Other (Please specify)</option></select><p class="text-red-500 text-xs mt-1 hidden" id="service-error">Please select a service</p></div>
+                            <div><label for="suburb" class="block text-sm text-gray-400 mb-1">Your Suburb</label><input type="text" id="suburb" name="suburb" class="form-input w-full px-4 py-3 rounded-lg" placeholder="e.g., Durbanville"></div>
+                            <div><label for="message" class="block text-sm text-gray-400 mb-1">Project Details</label><textarea id="message" name="message" rows="4" class="form-input w-full px-4 py-3 rounded-lg resize-none" placeholder="Tell us about your electrical needs..."></textarea></div>
+                            <div class="flex items-start gap-2"><input type="checkbox" id="consent" name="consent" required class="mt-1 w-4 h-4 text-yellow-500 border-gray-600 rounded bg-gray-900"><label for="consent" class="text-xs text-gray-400">I agree to be contacted about my electrical service inquiry. <span class="text-red-500">*</span></label></div>
+                            <p class="text-red-500 text-xs hidden" id="consent-error">You must agree to proceed</p>
+                            <button type="submit" id="submitBtn" class="w-full btn-primary py-4 rounded-lg flex items-center justify-center gap-2 disabled:opacity-50"><span id="btnText">Request Quote</span><i class="fas fa-paper-plane" id="btnIcon"></i><div id="btnLoader" class="hidden w-5 h-5 border-2 border-gray-900 border-t-transparent rounded-full animate-spin"></div></button>
+                            <p class="text-xs text-gray-500 text-center mt-4"><i class="fas fa-lock mr-1"></i>Your information is secure and will never be shared.</p>
+                        </form>
+                        <div id="successMessage" class="hidden text-center py-12">
+                            <div class="w-20 h-20 bg-green-500/10 rounded-full flex items-center justify-center text-green-500 text-4xl mx-auto mb-6 border border-green-500/30"><i class="fas fa-check"></i></div>
+                            <h4 class="text-3xl font-display font-bold text-white mb-3">Thank You!</h4>
+                            <p class="text-gray-400 mb-2">Your inquiry has been sent successfully.</p>
+                            <p class="text-gray-500 mb-6">We'll get back to you within 24 hours.</p>
+                            <div class="flex flex-col sm:flex-row gap-3 justify-center"><button onclick="BaChApp.resetForm()" class="px-6 py-2 bg-white/5 hover:bg-white/10 text-gray-300 rounded-lg border border-white/10">Send Another</button><a href="tel:+27639876451" class="px-6 py-2 btn-primary rounded-lg inline-flex items-center justify-center gap-2"><i class="fas fa-phone"></i>Call Us</a></div>
+                        </div>
+                        <div id="errorMessage" class="hidden text-center py-12">
+                            <div class="w-20 h-20 bg-red-500/10 rounded-full flex items-center justify-center text-red-500 text-4xl mx-auto mb-6 border border-red-500/30"><i class="fas fa-exclamation-triangle"></i></div>
+                            <h4 class="text-2xl font-display font-bold text-white mb-3">Oops!</h4>
+                            <p class="text-gray-400 mb-6">Something went wrong. Please try again or call us directly.</p>
+                            <button onclick="BaChApp.resetForm()" class="px-6 py-2 btn-primary rounded-lg">Try Again</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="py-12 bg-gray-950 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center gap-2 text-white text-xl font-display font-bold mb-4"><div class="w-8 h-8 rounded bg-yellow-500 flex items-center justify-center"><i class="fas fa-bolt text-gray-900 text-sm"></i></div><span>BaCh Electrical</span></div>
+                    <p class="text-sm text-gray-400 mb-4">Licensed electrician serving Durbanville and Cape Town's Northern Suburbs. Family-run business providing expert, prompt, affordable, and neat electrical services.</p>
+                    <div class="flex gap-4"><a href="#" class="text-gray-400 hover:text-yellow-500"><i class="fab fa-facebook-f"></i></a><a href="#" class="text-gray-400 hover:text-yellow-500"><i class="fab fa-whatsapp"></i></a></div>
+                </div>
+                <div><h5 class="text-white font-display font-bold mb-4">Services</h5><ul class="space-y-2 text-sm"><li><a href="#services" class="text-gray-400 hover:text-yellow-500">Compliance Certificates (COC)</a></li><li><a href="#services" class="text-gray-400 hover:text-yellow-500">Geyser Timer Installation</a></li><li><a href="#services" class="text-gray-400 hover:text-yellow-500">Prepaid Meter Installation</a></li><li><a href="#services" class="text-gray-400 hover:text-yellow-500">Electrical Repairs</a></li><li><a href="#services" class="text-gray-400 hover:text-yellow-500">New Installations</a></li></ul></div>
+                <div><h5 class="text-white font-display font-bold mb-4">Service Areas</h5><ul class="space-y-2 text-sm"><li class="text-gray-400">Durbanville</li><li class="text-gray-400">Bellville</li><li class="text-gray-400">Brackenfell</li><li class="text-gray-400">Kraaifontein</li><li class="text-gray-400">Northern Suburbs</li></ul></div>
+                <div><h5 class="text-white font-display font-bold mb-4">Contact</h5><ul class="space-y-3 text-sm"><li class="flex items-start gap-3"><i class="fas fa-phone mt-1 text-yellow-500"></i><a href="tel:+27639876451" class="text-gray-400 hover:text-yellow-500">063 987 6451</a></li><li class="flex items-start gap-3"><i class="fas fa-envelope mt-1 text-yellow-500"></i><a href="mailto:info@bachelectrical.co.za" class="text-gray-400 hover:text-yellow-500">info@bachelectrical.co.za</a></li><li class="flex items-start gap-3"><i class="fas fa-map-marker-alt mt-1 text-yellow-500"></i><span class="text-gray-400">1 Njala Crescent<br>Durbanville, 7550</span></li></ul></div>
+            </div>
+            <div class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4"><p class="text-sm text-gray-500">&copy; 2026 BaCh Electrical Services. All rights reserved.</p><div class="flex gap-6 text-sm"><a href="#" class="text-gray-500 hover:text-yellow-500">Privacy Policy</a><a href="#" class="text-gray-500 hover:text-yellow-500">Terms of Service</a><a href="#" class="text-gray-500 hover:text-yellow-500">POPIA Compliance</a></div></div>
+        </div>
+    </footer>
+    <div class="mobile-sticky-cta"><a href="tel:+27639876451" class="flex-1 bg-yellow-500 hover:bg-yellow-600 text-gray-900 py-3 px-4 rounded-lg font-bold flex items-center justify-center gap-2"><i class="fas fa-phone-alt"></i>Call Now</a><a href="#contact" class="flex-1 bg-cyan-500 hover:bg-cyan-600 text-white py-3 px-4 rounded-lg font-bold flex items-center justify-center gap-2"><i class="fas fa-paper-plane"></i>Get Quote</a></div>
+    <button id="backToTop" onclick="BaChApp.scrollToTop()" class="fixed bottom-24 md:bottom-8 right-8 w-12 h-12 rounded-full shadow-lg flex items-center justify-center transform translate-y-20 opacity-0 transition-all z-40"><i class="fas fa-arrow-up"></i></button>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+const BaChApp=(function(){'use strict';const CONFIG={animationDuration:800,scrollOffset:100,statsDuration:2000};const elements={};function init(){cacheElements();initAOS();initMobileMenu();initScrollEffects();initStatsAnimation();initProcessLine();initForm();initSmoothScroll()}function cacheElements(){elements.navbar=document.getElementById('navbar');elements.mobileMenuBtn=document.getElementById('mobile-menu-btn');elements.mobileMenu=document.getElementById('mobile-menu');elements.backToTop=document.getElementById('backToTop');elements.processLine=document.getElementById('processLine');elements.contactForm=document.getElementById('contactForm');elements.submitBtn=document.getElementById('submitBtn');elements.successMessage=document.getElementById('successMessage');elements.errorMessage=document.getElementById('errorMessage');elements.serviceSelect=document.getElementById('serviceSelect')}function initAOS(){if(typeof AOS!=='undefined'){AOS.init({once:true,offset:CONFIG.scrollOffset,duration:CONFIG.animationDuration,disable:function(){return window.matchMedia('(prefers-reduced-motion: reduce)').matches}})}}function initMobileMenu(){if(!elements.mobileMenuBtn||!elements.mobileMenu)return;elements.mobileMenuBtn.addEventListener('click',toggleMobileMenu);document.addEventListener('click',(e)=>{if(!elements.mobileMenu.contains(e.target)&&!elements.mobileMenuBtn.contains(e.target)&&!elements.mobileMenu.classList.contains('hidden')){toggleMobileMenu()}});document.addEventListener('keydown',(e)=>{if(e.key==='Escape'&&!elements.mobileMenu.classList.contains('hidden')){toggleMobileMenu()}})}function toggleMobileMenu(){const isExpanded=elements.mobileMenuBtn.getAttribute('aria-expanded')==='true';elements.mobileMenuBtn.setAttribute('aria-expanded',!isExpanded);elements.mobileMenu.classList.toggle('hidden');const icon=elements.mobileMenuBtn.querySelector('i');if(elements.mobileMenu.classList.contains('hidden')){icon.classList.remove('fa-times');icon.classList.add('fa-bars')}else{icon.classList.remove('fa-bars');icon.classList.add('fa-times')}}function initScrollEffects(){let ticking=false;window.addEventListener('scroll',()=>{if(!ticking){window.requestAnimationFrame(()=>{updateScrollEffects();ticking=false});ticking=true}},{passive:true});updateScrollEffects()}function updateScrollEffects(){const scrollY=window.scrollY;if(elements.navbar){elements.navbar.classList.toggle('scrolled',scrollY>50)}if(elements.backToTop){if(scrollY>300){elements.backToTop.classList.remove('translate-y-20','opacity-0')}else{elements.backToTop.classList.add('translate-y-20','opacity-0')}}}function initStatsAnimation(){const stats=document.querySelectorAll('.stat-number[data-target]');if(!stats.length)return;const observer=new IntersectionObserver((entries)=>{entries.forEach(entry=>{if(entry.isIntersecting){animateCounter(entry.target);observer.unobserve(entry.target)}})},{threshold:0.5});stats.forEach(stat=>observer.observe(stat))}function animateCounter(element){const target=parseInt(element.getAttribute('data-target'),10);if(isNaN(target))return;const duration=CONFIG.statsDuration;const startTime=performance.now();function update(currentTime){const elapsed=currentTime-startTime;const progress=Math.min(elapsed/duration,1);const easeOut=1-Math.pow(1-progress,3);const current=Math.floor(target*easeOut);element.textContent=current;if(progress<1){requestAnimationFrame(update)}else{const parentText=element.parentElement.textContent;element.textContent=target+(parentText.includes('%')?'%':target>10?'+':'')}}requestAnimationFrame(update)}function initProcessLine(){if(!elements.processLine)return;const observer=new IntersectionObserver((entries)=>{entries.forEach(entry=>{if(entry.isIntersecting){elements.processLine.classList.add('animate');observer.unobserve(entry.target)}})},{threshold:0.5});observer.observe(elements.processLine)}function initForm(){if(!elements.contactForm)return;const inputs=elements.contactForm.querySelectorAll('input[required],select[required]');inputs.forEach(input=>{input.addEventListener('blur',()=>validateField(input));input.addEventListener('input',()=>{if(input.classList.contains('error'))validateField(input)})});elements.contactForm.addEventListener('submit',handleSubmit)}function validateField(field){const errorEl=document.getElementById(field.id+'-error');let isValid=true;if(field.type==='email'){isValid=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value.trim())}else if(field.type==='checkbox'){isValid=field.checked}else{isValid=field.value.trim()!==''}if(!isValid&&field.value!==''){field.classList.add('error');field.classList.remove('success');if(errorEl)errorEl.classList.remove('hidden')}else if(isValid&&field.value!==''){field.classList.remove('error');field.classList.add('success');if(errorEl)errorEl.classList.add('hidden')}else{field.classList.remove('error','success');if(errorEl)errorEl.classList.add('hidden')}return isValid}function validateForm(){const inputs=elements.contactForm.querySelectorAll('input[required],select[required]');let isValid=true;inputs.forEach(input=>{if(!validateField(input))isValid=false});const consent=document.getElementById('consent');const consentError=document.getElementById('consent-error');if(consent&&!consent.checked){isValid=false;if(consentError)consentError.classList.remove('hidden')}else if(consentError){consentError.classList.add('hidden')}return isValid}async function handleSubmit(e){e.preventDefault();if(!validateForm()){const firstError=elements.contactForm.querySelector('.error');if(firstError)firstError.focus();return}setLoading(true);try{const response=await fetch(elements.contactForm.action,{method:'POST',body:new FormData(elements.contactForm),headers:{'Accept':'application/json'}});if(response.ok){showSuccess()}else{throw new Error('Failed')}}catch(err){console.error(err);showError()}finally{setLoading(false)}}function setLoading(loading){elements.submitBtn.disabled=loading;const btnText=document.getElementById('btnText');const btnIcon=document.getElementById('btnIcon');const btnLoader=document.getElementById('btnLoader');if(loading){btnText.textContent='Sending...';btnIcon.classList.add('hidden');btnLoader.classList.remove('hidden')}else{btnText.textContent='Request Quote';btnIcon.classList.remove('hidden');btnLoader.classList.add('hidden')}}function showSuccess(){elements.contactForm.classList.add('hidden');elements.successMessage.classList.remove('hidden')}function showError(){elements.contactForm.classList.add('hidden');elements.errorMessage.classList.remove('hidden')}function resetForm(){elements.contactForm.reset();elements.contactForm.classList.remove('hidden');elements.successMessage.classList.add('hidden');elements.errorMessage.classList.add('hidden');const inputs=elements.contactForm.querySelectorAll('input,select,textarea');inputs.forEach(input=>{input.classList.remove('error','success');const errorEl=document.getElementById(input.id+'-error');if(errorEl)errorEl.classList.add('hidden')})}function initSmoothScroll(){document.querySelectorAll('a[href^="#"]').forEach(anchor=>{anchor.addEventListener('click',function(e){const href=this.getAttribute('href');if(href==='#')return;e.preventDefault();const target=document.querySelector(href);if(target){target.scrollIntoView({behavior:'smooth',block:'start'});history.pushState(null,null,href)}})})}function scrollToContact(service){if(elements.serviceSelect){for(let i=0;i<elements.serviceSelect.options.length;i++){if(elements.serviceSelect.options[i].value===service){elements.serviceSelect.selectedIndex=i;break}}}document.getElementById('contact').scrollIntoView({behavior:'smooth'});setTimeout(()=>{const firstName=document.getElementById('firstName');if(firstName)firstName.focus()},800)}function scrollToTop(){window.scrollTo({top:0,behavior:'smooth'})}return{init,scrollToContact,scrollToTop,resetForm}})();if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',BaChApp.init)}else{BaChApp.init()}
+    </script>
+</body>
+</html>
